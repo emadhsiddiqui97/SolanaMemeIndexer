@@ -4,9 +4,9 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "start": "tsc &&  pm2 start dist/index.js",
-    "dev": "tsc && node dist/index.js --no-warnings",
-    "build": "tsc",
+    "start": "node init && tsc &&  pm2 start dist/index.js",
+    "dev": "node init && tsc && node dist/index.js --no-warnings",
+    "build": "node init && tsc",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "devDependencies": {
